@@ -1,0 +1,5 @@
+streamlit
+pymupdf
+gemini  #--openai
+python-dotenv
+chromadb

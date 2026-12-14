@@ -1,0 +1,9 @@
+question,expected_answer,answerable
+How many annual leave days are available?,20 days,yes
+How many sick leave days are available?,10 days,yes
+What are the working hours?,9 AM to 6 PM,yes
+How many work from home days are allowed?,2 days per week,yes
+Is manager approval required for leave?,Yes,yes
+What is the company's annual revenue?,Not available,no
+Who is the CEO of the company?,Not available,no
+What was last year's profit?,Not available,no
