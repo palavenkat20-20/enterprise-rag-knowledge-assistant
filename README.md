@@ -35,6 +35,6 @@
            --chunking.py = previously in lesson_6 bkp code there is a function called def create_chunks(pages) , which will create chunks but it cant connect the sentensces, so to connect the sentences clearly, we created chunking.py file to prevent the missing of meaning, by cretaing this file , we will remove the 3 rd step from app.py file and add the import step at the top
 
            --testquestions.csv==questions to test
-           
+           --cloud_app.py is a file to deploy the application to cloud, app.py is file code where we can show it to managers locally from our computers
 
 
